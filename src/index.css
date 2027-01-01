@@ -1,3 +1,27 @@
+:root {
+  /* 基本の色 */
+  --color-primary: #c8202b;       /* 上部の帯、抽選画面の背景、メインのボタン */
+  --color-primary-dark: #8e1018;  /* ルーレットの面、当選カードの影 */
+  --color-accent: #f5b921;        /* 「回す」ボタン、ルーレットの枠 */
+  --color-surface: #fbe3e1;       /* プレビューと当選回数の背景、当選した行 */
+  --color-text: #2a1214;          /* 本文の文字、ルーレットの針 */
+  --color-white: #ffffff;         /* 画面の背景、朱の上の文字 */
+
+  /* 文字・線・状態の色 */
+  --color-link: #b01622;          /* リンク、確率の過不足、残り数 */
+  --color-text-sub: #6e595a;      /* 補足の文字 */
+  --color-text-drawn: #746061;    /* 当選済みの文字 */
+  --color-border: #9c7f80;        /* 入力欄とボタンの枠線 */
+  --color-divider: #ead9d8;       /* 区切り線 */
+  --color-disabled: #d9c6c5;      /* 押せない保存ボタン */
+  --color-disabled-text: #57403f; /* 押せない保存ボタンの文字 */
+  --font-title: 'Dela Gothic One', sans-serif;
+  --font-body: 'Zen Kaku Gothic New', sans-serif;
+}
+
 body {
   margin: 0;
+  font-family: var(--font-body);
+  color: var(--color-text);
+  background: var(--color-white);
 }
